@@ -10,7 +10,7 @@ of the SVR.
 The experiments are conducted on the REWD dataset.
 Source: (https://lei.lums.edu.pk/datasets/residential-energy-and-weather-data-pakistan.html)
 
-The dataset contains energy consumption data used for training and testing the model. The dataset can be requested or obtained from its original source, which is publically available on LUMS university website.
+The dataset contains energy consumption data used for training and testing the model. The dataset was used for training and testing the forecasting models. Please refer to the original source for dataset access and usage conditions.
 
 # Code Information
 The code includes:
